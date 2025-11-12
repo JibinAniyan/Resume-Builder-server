@@ -1,0 +1,288 @@
+{
+  "resumes": [
+    {
+      "id": "ba09"
+    },
+    {
+      "id": "4421"
+    },
+    {
+      "id": "8b99"
+    },
+    {
+      "id": "0185"
+    },
+    {
+      "id": "78f5"
+    },
+    {
+      "id": "b333"
+    },
+    {
+      "id": "6c9f",
+      "username": "jibin",
+      "jobTitle": "nkjbkjb",
+      "location": "jjbkhbgkhg",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "MONGODB"
+      ],
+      "summary": "Enthusiastic and detail-oriented MERN Stack Developer with hands-on experience in building dynamic and responsive web applications using  MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    },
+    {
+      "id": "225f",
+      "username": "JIBIN",
+      "jobTitle": "jonjlncvsdvsv",
+      "location": "svsv",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [],
+      "summary": ""
+    },
+    {
+      "id": "6ec2",
+      "username": "af",
+      "jobTitle": "asd",
+      "location": "asdad",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [],
+      "summary": ""
+    },
+    {
+      "id": "3427",
+      "username": "Haluxe",
+      "jobTitle": "MEARN",
+      "location": "KOCHI",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "NODE JS",
+        "REACT",
+        "MONGODB",
+        "ANGULAR"
+      ],
+      "summary": "Enthusiastic and detail-oriented MERN Stack Developer with hands-on experience in building dynamic and responsive web applications using  MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    },
+    {
+      "id": "d164",
+      "username": "Bumrah",
+      "jobTitle": "MEARN",
+      "location": "Bangalore",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "NODE JS",
+        "REACT",
+        "MONGODB",
+        "ANGULAR"
+      ],
+      "summary": "Enthusiastic and detail-oriented MERN Stack Developer with hands-on experience in building dynamic and responsive web applications using  MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    },
+    {
+      "id": "7440",
+      "username": "Surya T.B",
+      "jobTitle": "Software testing",
+      "location": "Pathanamthitta",
+      "email": "suryatb80@gmail.com",
+      "mobile": "896543567",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "Testing",
+      "collage": "STAS",
+      "university": "MG",
+      "passoutYear": "2025",
+      "jobType": "Job",
+      "company": "EY",
+      "cLocation": "Kochi",
+      "duration": "2yr",
+      "userSkills": [
+        "COMMUNICATION",
+        "COACHING"
+      ],
+      "summary": "Enthusiastic and detail-oriented MERN Stack Developer with hands-on experience in building dynamic and responsive web applications using  MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    },
+    {
+      "id": "796a",
+      "username": "jibin",
+      "jobTitle": "jafsljb",
+      "location": "asdad",
+      "email": "a",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "REACT",
+        "COMMUNICATION",
+        "COACHING"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "b438",
+      "username": "JibiN",
+      "jobTitle": "MASMAS",
+      "location": "caca",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "COMMUNICATION",
+        "ANGULAR"
+      ],
+      "summary": "Enthusiastic and detail-oriented MERN Stack  Developer with hands-on experience in building dynamic and responsive web applications using MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    },
+    {
+      "id": "870e",
+      "username": "AMGITH",
+      "jobTitle": "ABCD",
+      "location": "ABCDEF",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "COACHING",
+        "EXPRESS JS",
+        "MONGODB"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "90c4",
+      "username": "ABCD",
+      "jobTitle": "ABCaa",
+      "location": "sndvlsjbvdj;b;zdj",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "MONGODB",
+        "REACT"
+      ],
+      "summary": " Enthusiastic and detail-oriented MERN Stack Developer with hands-on experience in building dynamic and responsive web applications using MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    },
+    {
+      "id": "9a8c",
+      "username": "Jishnu C",
+      "jobTitle": "Front-end Developer",
+      "location": "Chandhanapally",
+      "email": "",
+      "mobile": "",
+      "github": "",
+      "linkedin": "",
+      "portfolio": "",
+      "course": "",
+      "collage": "",
+      "university": "",
+      "passoutYear": "",
+      "jobType": "",
+      "company": "",
+      "cLocation": "",
+      "duration": "",
+      "userSkills": [
+        "REACT",
+        "COMMUNICATION",
+        "POWER BI",
+        "ANGULAR"
+      ],
+      "summary": " Enthusiastic and detail-oriented MERN Stack Developer with hands-on experience in building dynamic and responsive web applications using MongoDB, Express.js, React.js, and Node.js. Skilled in designing RESTful APIs, developing reusable React components, and managing state efficiently. Adept at integrating front-end interfaces with back-end services and ensuring seamless user experiences. Passionate about writing clean, maintainable code and continuously learning new technologies to enhance application performance."
+    }
+  ],
+  "history": []
+}
